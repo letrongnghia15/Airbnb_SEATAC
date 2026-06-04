@@ -1,0 +1,18 @@
+Drop your photos into this "images" folder using these exact file names
+(the website already references them, so they'll appear automatically):
+
+  hero.jpg     -> main photo (front of the home), shown in the hero
+  photo1.jpg   -> living space (About section)
+  photo2.jpg   -> bedroom        (gallery)
+  photo3.jpg   -> kitchen        (gallery)
+  photo4.jpg   -> bathroom       (gallery)
+  photo5.jpg   -> workspace      (gallery)
+  photo6.jpg   -> dining area    (gallery)
+  photo7.jpg   -> backyard       (gallery)
+  photo8.jpg   -> parking        (gallery)
+
+Tips:
+- Keep file names lowercase and exactly as above.
+- JPG or PNG both work (if PNG, rename keeping .jpg OR edit the names in index.html).
+- Recommended width ~1600px, under ~500 KB each for fast loading.
+- You can delete this .txt file before uploading.
